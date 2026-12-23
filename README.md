@@ -1,7 +1,7 @@
 # Rensys
 
 **Current baseline: v1.1**  
-Repository: [KaramiLakeh/Rensys](https://github.com/KaramiLakeh/Rensys)  
+Repository: [Renwaves/Rensys](https://github.com/Renwaves/Rensys)  
 Live application: [renwaves.com/rensys/](https://renwaves.com/rensys/)  
 User guide: [renwaves.com/rensys/docs/](https://renwaves.com/rensys/docs/)
 
